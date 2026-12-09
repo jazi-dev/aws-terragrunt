@@ -1,0 +1,21 @@
+# Terraform and Terragrunt working directories
+**/.terraform/*
+**/.terragrunt-cache/*
+
+# Local state, plans, and variable values
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+!*.tfvars.example
+
+# Generated diagnostics and overrides
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Operating system files
+.DS_Store
